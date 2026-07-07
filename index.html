@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoMap | Centros de Reciclaje</title>
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand"><span class="brand-icon">♻</span><span>EcoMap</span></a>
+
+      <nav class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="centros.html">Centros</a>
+        <a href="#admin">Administrar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#admin" class="btn btn-secondary">Iniciar sesión</a>
+        <a href="mapa.html" class="btn btn-primary">Ver mapa</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Encuentra el centro de reciclaje más cercano.</h1>
+          <p>Conectamos a la comunidad con puntos de recolección seguros, accesibles y actualizados.</p>
+
+          <div class="hero-actions">
+            <a href="mapa.html" class="btn btn-primary">Explorar mapa</a>
+            <a href="#buscar" class="btn btn-secondary">Buscar centro</a>
+          </div>
+
+          <div class="stats-row">
+            <span class="stat-pill">📍 120+ centros</span>
+            <span class="stat-pill">♻ 18 tipos de material</span>
+            <span class="stat-pill">🕒 Atención diaria</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="map-preview">
+            <div class="marker one"></div>
+            <div class="marker two"></div>
+            <div class="marker three"></div>
+            <div class="marker four"></div>
+            <div class="map-panel"><strong>Centro de reciclaje central</strong><span>Av. Principal #120 · Abierto hoy</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="quick-actions">
+        <a href="mapa.html" class="quick-card"><div class="quick-icon">🗺</div><h3>Ver mapa</h3><p>Explora centros cerca de ti.</p></a>
+        <a href="#buscar" class="quick-card"><div class="quick-icon">🔎</div><h3>Buscar centro</h3><p>Filtra por ubicación o material.</p></a>
+        <a href="#admin" class="quick-card"><div class="quick-icon">⚙</div><h3>Administrar centros</h3><p>Gestiona registros y actualiza información.</p></a>
+      </div>
+    </section>
+
+    <section id="beneficios">
+      <div class="container">
+        <div class="section-title"><h2>¿Por qué usar EcoMap?</h2><a href="#">Conocer más</a></div>
+
+        <div class="feature-grid">
+          <div class="feature-card"><h3>Ubicación rápida</h3><p>Visualiza en minutos dónde puedes llevar tus residuos reciclables.</p></div>
+          <div class="feature-card"><h3>Información clara</h3><p>Consulta horarios, contacto y requisitos de entrega en un solo lugar.</p></div>
+          <div class="feature-card"><h3>Participación comunitaria</h3><p>Promueve hábitos responsables y un mejor manejo de residuos en la comunidad.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="buscar">
+      <div class="container">
+        <div class="info-banner">
+          <div><h3>Tu guía para reciclar correctamente</h3><p>Revisa qué materiales aceptan cada centro y evita errores al momento de entregar.</p></div>
+          <a href="#buscar" class="btn btn-secondary" style="background:#fff;color:#1f6d49;">Ver recomendaciones</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <p>© 2026 EcoMap. Todos los derechos reservados.</p>
+      <p>Reciclar hoy, cuidar mañana.</p>
+    </div>
+  </footer>
+</body>
+</html>
